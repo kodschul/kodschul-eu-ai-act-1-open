@@ -41,7 +41,7 @@
 
 ## Wertschöpfungskette: wer welche Rolle hat
 
-![Rollen entlang der Kette: Anbieter, Einführer und Händler, Betreiber, betroffene Personen; Pfeil nach Art. 25: Betreiber wird Anbieter](../assets/images/m01/rollen-anbieter-betreiber.png)
+<img src="https://raw.githubusercontent.com/kodschul/kodschul-eu-ai-act-1-open/df777794a15e7596e9c4e0489f28a8a62651656b/assets/images/m01/rollen-anbieter-betreiber.png" alt="Rollen entlang der Kette: Anbieter, Einführer und Händler, Betreiber, betroffene Personen; Pfeil nach Art. 25: Betreiber wird Anbieter" width="720" />
 
 _Quelle: eigene Darstellung nach Art. 3 Nr. 3, 4, 6, 7 und Art. 25 KI-VO, 01.12.2026._
 
@@ -49,7 +49,7 @@ Ein Unternehmen kann mehrere Rollen zugleich haben: Betreiber von Copilot und An
 
 ## GPAI: Modell, System, Betreiber
 
-![Kette: GPAI-Modell wie GPT oder Claude, darauf ein GPAI-System wie ChatGPT oder Copilot Chat, genutzt vom Betreiber Nordwind](../assets/images/m01/gpai-modell-system-betreiber.png)
+<img src="https://raw.githubusercontent.com/kodschul/kodschul-eu-ai-act-1-open/df777794a15e7596e9c4e0489f28a8a62651656b/assets/images/m01/gpai-modell-system-betreiber.png" alt="Kette: GPAI-Modell wie GPT oder Claude, darauf ein GPAI-System wie ChatGPT oder Copilot Chat, genutzt vom Betreiber Nordwind" width="720" />
 
 _Quelle: eigene Darstellung nach Art. 3 Nr. 63, 66 KI-VO, 01.12.2026._
 

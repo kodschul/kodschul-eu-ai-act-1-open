@@ -39,7 +39,7 @@
 
 ## Vier Risikostufen der KI-Verordnung
 
-![Die vier Risikostufen als Pyramide mit Fundstelle und je einem Nordwind-Beispiel](../assets/images/m02/risikopyramide.png)
+<img src="https://raw.githubusercontent.com/kodschul/kodschul-eu-ai-act-1-open/df777794a15e7596e9c4e0489f28a8a62651656b/assets/images/m02/risikopyramide.png" alt="Die vier Risikostufen als Pyramide mit Fundstelle und je einem Nordwind-Beispiel" width="720" />
 
 _Quelle: eigene Darstellung nach Art. 4, 5, 6, 50 KI-VO, 01.12.2026; Nordwind Logistik GmbH ist fiktiv._
 

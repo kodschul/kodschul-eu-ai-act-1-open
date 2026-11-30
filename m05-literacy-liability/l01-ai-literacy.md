@@ -46,7 +46,7 @@
 
 Neue Fassung im Wortlaut: [00-wortlaute](../00-wortlaute.md#art-4). Alte Fassung: [VO (EU) 2024/1689 auf EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/deu).
 
-![AI Act Service Desk zeigt Artikel 4 mit der Markierung „GEÄNDERT“](../assets/images/m01/service-desk-artikel.png)
+<img src="https://raw.githubusercontent.com/kodschul/kodschul-eu-ai-act-1-open/df777794a15e7596e9c4e0489f28a8a62651656b/assets/images/m01/service-desk-artikel.png" alt="AI Act Service Desk zeigt Artikel 4 mit der Markierung „GEÄNDERT“" width="720" />
 
 _Quelle: eigener Screenshot, AI Act Service Desk, Artikel 4, 01.12.2026._
 

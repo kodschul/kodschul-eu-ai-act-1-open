@@ -40,7 +40,7 @@
 
 ## Meldeweg des Betreibers nach Art. 26 Abs. 5
 
-![Meldeweg des Betreibers: Risiko oder Vorfall erkennen, Nutzung aussetzen, Anbieter informieren, Behörde informieren, dokumentieren](../assets/images/m04/meldeweg-betreiber.png)
+<img src="https://raw.githubusercontent.com/kodschul/kodschul-eu-ai-act-1-open/df777794a15e7596e9c4e0489f28a8a62651656b/assets/images/m04/meldeweg-betreiber.png" alt="Meldeweg des Betreibers: Risiko oder Vorfall erkennen, Nutzung aussetzen, Anbieter informieren, Behörde informieren, dokumentieren" width="720" />
 
 _Quelle: eigene Darstellung nach Art. 26 Abs. 5 und Art. 73 KI-VO, 01.12.2026._
 

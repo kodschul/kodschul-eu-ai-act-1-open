@@ -26,7 +26,7 @@
 - Die KI-Verordnung gilt nicht auf einen Schlag: Art. 113 staffelt die Pflichten von 2025 bis 2028, Art. 111 regelt Altsysteme bis 2030.
 - Für Betreiber zählen fünf Stichtage; drei davon liegen schon in der Vergangenheit (Stand: 01.12.2026).
 
-![Zeitstrahl der KI-Verordnung von 2024 bis 2030 mit den Stichtagen nach Art. 113 in der Fassung des Omnibus](../assets/images/m03/zeitstrahl-ai-act.png)
+<img src="https://raw.githubusercontent.com/kodschul/kodschul-eu-ai-act-1-open/df777794a15e7596e9c4e0489f28a8a62651656b/assets/images/m03/zeitstrahl-ai-act.png" alt="Zeitstrahl der KI-Verordnung von 2024 bis 2030 mit den Stichtagen nach Art. 113 in der Fassung des Omnibus" width="720" />
 
 _Quelle: eigene Darstellung nach Art. 111 und 113 KI-VO i. d. F. VO (EU) 2026/1744, 01.12.2026._
 

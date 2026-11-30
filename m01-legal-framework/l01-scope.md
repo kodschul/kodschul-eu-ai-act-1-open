@@ -28,7 +28,7 @@
 
 ## KI-Verordnung auf einen Blick
 
-![Die vier Risikostufen der KI-Verordnung als Pyramide: verboten, hohes Risiko, Transparenz, minimales Risiko](../assets/images/m02/risikopyramide.png)
+<img src="https://raw.githubusercontent.com/kodschul/kodschul-eu-ai-act-1-open/df777794a15e7596e9c4e0489f28a8a62651656b/assets/images/m02/risikopyramide.png" alt="Die vier Risikostufen der KI-Verordnung als Pyramide: verboten, hohes Risiko, Transparenz, minimales Risiko" width="720" />
 
 _Quelle: eigene Darstellung nach Art. 5, 6, 50 KI-VO, 01.12.2026._
 
@@ -99,7 +99,7 @@ Die Verordnung gilt unmittelbar. Das KI-MIG regelt in Deutschland, welche Behör
 
 Der deutsche Wortlaut in der geänderten Fassung steht im **AI Act Service Desk** der Kommission. Die Marken „NEU“ und „GEÄNDERT“ zeigen, was der Omnibus geändert hat.
 
-![AI Act Service Desk: Artikel 4 KI-Kompetenz mit der Marke GEÄNDERT über Absatz 1](../assets/images/m01/service-desk-artikel.png)
+<img src="https://raw.githubusercontent.com/kodschul/kodschul-eu-ai-act-1-open/df777794a15e7596e9c4e0489f28a8a62651656b/assets/images/m01/service-desk-artikel.png" alt="AI Act Service Desk: Artikel 4 KI-Kompetenz mit der Marke GEÄNDERT über Absatz 1" width="720" />
 
 _Quelle: eigener Screenshot, [AI Act Service Desk, Art. 4](https://ai-act-service-desk.ec.europa.eu/de/ai-act/article-4), 01.12.2026._
 

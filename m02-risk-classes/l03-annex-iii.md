@@ -58,7 +58,7 @@ _Quelle: [Anhang III KI-VO](https://ai-act-service-desk.ec.europa.eu/de/ai-act/a
 
 ## Ausnahme nach Art. 6 Abs. 3 und Profiling
 
-![Prüfweg in drei Fragen: Bereich aus Anhang III, Profiling, Ausnahme nach Art. 6 Abs. 3](../assets/images/m02/hochrisiko-pruefweg.png)
+<img src="https://raw.githubusercontent.com/kodschul/kodschul-eu-ai-act-1-open/df777794a15e7596e9c4e0489f28a8a62651656b/assets/images/m02/hochrisiko-pruefweg.png" alt="Prüfweg in drei Fragen: Bereich aus Anhang III, Profiling, Ausnahme nach Art. 6 Abs. 3" width="720" />
 
 _Quelle: eigene Darstellung nach Art. 6 Abs. 2–4 und Anhang III KI-VO, 01.12.2026._
 
@@ -118,23 +118,23 @@ Die Zusammenfassungsseite hat eine Schaltfläche „Senden“. Sie überträgt d
 
 ### Nordwind-Fall 3 im Kompass
 
-![Kompass, Startseite mit den fünf Prüfungsarten](../assets/images/m02/kompass-01-start.png)
+<img src="https://raw.githubusercontent.com/kodschul/kodschul-eu-ai-act-1-open/df777794a15e7596e9c4e0489f28a8a62651656b/assets/images/m02/kompass-01-start.png" alt="Kompass, Startseite mit den fünf Prüfungsarten" width="720" />
 
 _Quelle: eigener Screenshot, KI-Compliance-Kompass der Bundesnetzagentur, Startseite, 01.12.2026._
 
-![Kompass, Auswahl der Prüfungsart „Hochrisiko-Systeme“](../assets/images/m02/kompass-02-pruefungsart.png)
+<img src="https://raw.githubusercontent.com/kodschul/kodschul-eu-ai-act-1-open/df777794a15e7596e9c4e0489f28a8a62651656b/assets/images/m02/kompass-02-pruefungsart.png" alt="Kompass, Auswahl der Prüfungsart „Hochrisiko-Systeme“" width="720" />
 
 _Quelle: eigener Screenshot, KI-Compliance-Kompass, Seite 2, 01.12.2026._
 
-![Kompass, Frage zu Anhang III Nr. 4 „Beschäftigung/Personal“ mit Antwort Ja](../assets/images/m02/kompass-03-beschaeftigung.png)
+<img src="https://raw.githubusercontent.com/kodschul/kodschul-eu-ai-act-1-open/df777794a15e7596e9c4e0489f28a8a62651656b/assets/images/m02/kompass-03-beschaeftigung.png" alt="Kompass, Frage zu Anhang III Nr. 4 „Beschäftigung/Personal“ mit Antwort Ja" width="720" />
 
 _Quelle: eigener Screenshot, KI-Compliance-Kompass, Prüfungsart Hochrisiko-Systeme, 01.12.2026._
 
-![Kompass, Frage „Nimmt das KI-System ein Profiling vor?“ mit Antwort Ja und Ergebnis Hochrisiko](../assets/images/m02/kompass-04-profiling.png)
+<img src="https://raw.githubusercontent.com/kodschul/kodschul-eu-ai-act-1-open/df777794a15e7596e9c4e0489f28a8a62651656b/assets/images/m02/kompass-04-profiling.png" alt="Kompass, Frage „Nimmt das KI-System ein Profiling vor?“ mit Antwort Ja und Ergebnis Hochrisiko" width="720" />
 
 _Quelle: eigener Screenshot, KI-Compliance-Kompass, Prüfungsart Hochrisiko-Systeme, 01.12.2026._
 
-![Kompass, Zusammenfassung mit vorläufiger Einordnung „Hochrisiko-KI-System gemäß Art. 6 KI-VO“](../assets/images/m02/kompass-06-zusammenfassung.png)
+<img src="https://raw.githubusercontent.com/kodschul/kodschul-eu-ai-act-1-open/df777794a15e7596e9c4e0489f28a8a62651656b/assets/images/m02/kompass-06-zusammenfassung.png" alt="Kompass, Zusammenfassung mit vorläufiger Einordnung „Hochrisiko-KI-System gemäß Art. 6 KI-VO“" width="720" />
 
 _Quelle: eigener Screenshot, KI-Compliance-Kompass, Zusammenfassung, 01.12.2026._
 
@@ -157,7 +157,7 @@ Vorläufige Einordnungen auf der Zusammenfassungsseite: „Ihr KI-System ist ein
 
 Erst wenn Profiling mit Nein beantwortet wird, fragt der Kompass die vier Ausnahmen einzeln ab, z. B. „Führt das KI-System nur eine eng gefasste Verfahrensaufgabe durch …?“. Werden alle vier verneint, lautet das Ergebnis ebenfalls Hochrisiko.
 
-![Kompass, erste Ausnahmefrage „eng gefasste Verfahrensaufgabe“ nach Profiling = Nein](../assets/images/m02/kompass-05-ausnahme.png)
+<img src="https://raw.githubusercontent.com/kodschul/kodschul-eu-ai-act-1-open/df777794a15e7596e9c4e0489f28a8a62651656b/assets/images/m02/kompass-05-ausnahme.png" alt="Kompass, erste Ausnahmefrage „eng gefasste Verfahrensaufgabe“ nach Profiling = Nein" width="720" />
 
 _Quelle: eigener Screenshot, KI-Compliance-Kompass, Prüfungsart Hochrisiko-Systeme mit Profiling = Nein, 01.12.2026._
 

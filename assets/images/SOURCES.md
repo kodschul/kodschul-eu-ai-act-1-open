@@ -1,6 +1,6 @@
 # Bildquellen
 
-Alle Bilder in diesem Ordner sind eigene Darstellungen oder eigene Screenshots (Stand 01.12.2026). Grafiken: HTML-Quellen in `scripts/diagrams/` des Kursrepos, gerendert mit `slides-dev/scripts/render-diagrams.mjs`. Screenshots: `slides-dev/scripts/capture-service-desk.mjs`, `scripts/capture-kompass.mjs`.
+Eigene Darstellungen und Screenshots (Stand 01.12.2026). Handouts und Folien binden sie über den festen Commit-Link ein: `https://raw.githubusercontent.com/kodschul/kodschul-eu-ai-act-1-open/df777794a15e7596e9c4e0489f28a8a62651656b/assets/images/<Datei>`; neue oder neu erzeugte Bilder liegen bis zur ersten Veröffentlichung lokal in diesem Ordner. Grafiken: HTML-Quellen in `scripts/diagrams/` des Kursrepos, gerendert mit `slides-dev/scripts/render-diagrams.mjs`. Screenshots: `slides-dev/scripts/capture-service-desk.mjs`, `scripts/capture-kompass.mjs`.
 
 | Datei | Inhalt | Quelle | Urheber/Lizenz | erstellt am |
 | --- | --- | --- | --- | --- |

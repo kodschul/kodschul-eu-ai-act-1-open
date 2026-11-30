@@ -21,7 +21,7 @@
 
 ## Umsetzung in drei Phasen
 
-![Phasenplan: Phase 1 sofort, Phase 2 bis Mitte 2027, Phase 3 ab 02.12.2027, dauerhaft](../assets/images/m07/phasenplan.png)
+<img src="https://raw.githubusercontent.com/kodschul/kodschul-eu-ai-act-1-open/df777794a15e7596e9c4e0489f28a8a62651656b/assets/images/m07/phasenplan.png" alt="Phasenplan: Phase 1 sofort, Phase 2 bis Mitte 2027, Phase 3 ab 02.12.2027, dauerhaft" width="720" />
 
 _Quelle: eigene Darstellung nach Art. 113 KI-VO, 01.12.2026._
 
